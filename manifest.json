@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Live CSS Editor",
+  "description": "Edit and apply custom CSS on any website in real time. its created by aakashkasturiya",
+  "version": "1.0",
+   "author": "Aakash Kasturiya",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128":"icons/icon128.png"
+    }
+  },
+  "permissions": ["scripting", "activeTab", "storage"],
+  "host_permissions": ["<all_urls>"]
+}
+    
